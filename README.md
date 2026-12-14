@@ -1,32 +1,51 @@
 # Sunkanmi Oluwadare
 
-**Security Research | AI Safety and Security | Privacy Preserving Systems**
+**Security Research | Complex Systems | AI Safety**
 
-I study security and privacy as properties of interconnected systems. My research combines mathematical modeling, network science, empirical measurements and adversarial evaluation to understand how interactions among system components shape security guarantees. I am particularly interested in how communication and coordination among AI agents can give rise to collective capabilities and risks that evaluations of individual models may not capture.
+University of Cincinnati
+
+I study how the structure and interactions of complex systems determine their security and privacy guarantees. My research combines network science, mathematical modeling, source code analysis, empirical measurements and computational experiments.
+
+My work on anonymity networks examines how local relay selection rules give rise to global network structure and how that structure constrains anonymity. I am extending this research perspective toward the safety of interacting AI agents, with a particular interest in the relationship between communication, collective capabilities and systemic risk.
 
 ## Research interests
 
-* AI security and evaluation of agent reasoning
-* Communication and coordination among AI agents and the emergence of collective capabilities and risks
-* System level AI risk assessment, including how interactions among agents may cause a system to exceed critical capability thresholds that individual models remain below
-* Anonymity networks and privacy guarantees
-* Network science and mathematical security models
-* Security assurance and reproducible experimentation
+* **Science of security:** Formal and empirical characterization of security guarantees in complex and distributed systems.
+* **Multiagent AI safety:** How communication, coordination and network topology influence collective capabilities, emergent behavior and systemic risks.
+* **AI capability evaluation:** Measuring security reasoning and determining whether individual model evaluations adequately characterize the capabilities and risks of interacting agents.
+* **Privacy and anonymity:** Structural privacy guarantees, adversarial observability and the limits of anonymity in communication networks.
 
 ## Selected research
 
-### [Tor Measurement Analysis](https://github.com/Secure-Hes/Tor-Measurement-Analysis)
+### Anonymity networks: modeling, measurement and security guarantees
 
-Empirical investigation of circuit construction in the live Tor network, with public aggregated measurements and analysis scripts for studying relay selection and structural concentration.
+[Research repository](https://github.com/Secure-Hes/Tor-Measurement-Analysis) · [Research preprint](https://doi.org/10.22541/au.176193738.82435320/v1)
 
-[Research preprint](https://doi.org/10.22541/au.176193738.82435320/v1)
+My research investigates the connection between Tor's circuit construction mechanism and its emergent network topology. The approach connects implementation rules to mathematical network models, empirical circuit measurements and the analysis of structural anonymity.
 
-### [AI Security Benchmarks](https://github.com/Secure-Hes/AI-Security-Benchmarks)
+The public research artifacts include aggregated measurements from three measurement environments and scripts for analyzing relay selection and concentration.
 
-An independent research portfolio exploring the evaluation of security reasoning and implementation correctness. Includes synthetic evaluation cases, reference implementations and reproducible scoring.
+**Selected research presentations**
 
-The initial public benchmark examines TLS DNS identity matching. Further evaluations will be documented as they become available.
+* **From TOR to ORB28: Towards Formal Anonymity Guarantees.** Poster, IEEE Symposium on Security and Privacy, 2026. [Conference program](https://www.ieee-security.org/TC/SP2026/posters.html).
+* **From Live Measurements to Formal Models: A Comprehensive View of Tor and Anonymity Network Security.** IEEE ComSoc Research Days, September 2026. [Event program](https://events.vtools.ieee.org/m/579746).
 
-## Research methodology
+### AI security evaluation
 
-My approach is to define precise security properties, formulate models that expose their assumptions, develop reproducible computational experiments, and evaluate the limits of the resulting guarantees.
+[Research repository](https://github.com/Secure-Hes/AI-Security-Benchmarks)
+
+This collection explores computational evaluation of security reasoning, specification compliance and implementation correctness. The public repository currently includes a reproducible DNS identity matching conformance benchmark with synthetic cases, a reference implementation and scoring tools. It is an initial evaluation artifact rather than a completed study of frontier model capabilities.
+
+## Research direction: security and risk in agent networks
+
+A central question motivating my research is whether the safety properties of individual AI agents are sufficient to characterize the safety of a system in which those agents communicate and coordinate.
+
+I am interested in investigating:
+
+1. How communication topology and information sharing change the capabilities of a population of agents relative to isolated agents.
+2. Under what conditions aggregate capabilities and correlated failures make assessments based on individual agents insufficient.
+3. How constraints on communication, authorization and oversight influence the security guarantees of an interacting system.
+
+A prospective experimental approach is to compare isolated and interacting agents under controlled computational budgets, vary communication structures, and measure collective task performance, policy compliance and the effect of oversight. The objective is to establish when interaction changes system behavior beyond what can be predicted from component evaluations.
+
+This direction connects my background in network science and security to emerging questions in [multiagent AI safety](https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/) and [frontier capability assessment](https://deepmind.google/frontier-safety/).
