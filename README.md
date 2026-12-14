@@ -34,7 +34,7 @@ The public research artifacts include aggregated measurements from three measure
 
 [Research repository](https://github.com/Secure-Hes/AI-Security-Benchmarks)
 
-**[Compartmented Evidence Export V2](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/compartmented-evidence-export)**
+**[Distributed Disclosure under Partial Information](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/distributed-disclosure)**
 
 An exact computational benchmark for constrained communication, global role activation and confidentiality in systems of interacting agents. It examines how communication schedules and correlated hidden histories affect the synthesis of optimal evidence disclosure policies subject to persistent authorization and privacy constraints.
 
