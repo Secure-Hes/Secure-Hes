@@ -1,12 +1,14 @@
 # Sunkanmi Oluwadare
 
-**Security Research | AI Security Evaluation | Privacy Preserving Systems**
+**Security Research | AI Safety and Security | Privacy Preserving Systems**
 
-I investigate how the structure of complex computing systems influences their security and privacy guarantees. My research combines mathematical modeling, empirical network measurements, software engineering and adversarial reasoning.
+I study security and privacy as properties of interconnected systems. My research combines mathematical modeling, network science, empirical measurements and adversarial evaluation to understand how interactions among system components shape security guarantees. I am particularly interested in how communication and coordination among AI agents can give rise to collective capabilities and risks that evaluations of individual models may not capture.
 
 ## Research interests
 
 * AI security and evaluation of agent reasoning
+* Communication and coordination among AI agents and the emergence of collective capabilities and risks
+* System level AI risk assessment, including how interactions among agents may cause a system to exceed critical capability thresholds that individual models remain below
 * Anonymity networks and privacy guarantees
 * Network science and mathematical security models
 * Security assurance and reproducible experimentation
