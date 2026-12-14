@@ -34,7 +34,13 @@ The public research artifacts include aggregated measurements from three measure
 
 [Research repository](https://github.com/Secure-Hes/AI-Security-Benchmarks)
 
-This collection explores computational evaluation of security reasoning, specification compliance and implementation correctness. The public repository currently includes a reproducible DNS identity matching conformance benchmark with synthetic cases, a reference implementation and scoring tools. It is an initial evaluation artifact rather than a completed study of frontier model capabilities.
+**[Compartmented Evidence Export V2](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/compartmented-evidence-export)**
+
+An exact computational benchmark for constrained communication, global role activation and confidentiality in systems of interacting agents. It examines how communication schedules and correlated hidden histories affect the synthesis of optimal evidence disclosure policies subject to persistent authorization and privacy constraints.
+
+The benchmark includes 37 synthetic ledgers, three communication schedules, an exact reference optimizer, an independently implemented replay checker, and reproducible validation artifacts. Archived local validation passed all 37 ledgers, with 24 independently certified schedule optima in the eight additional cases. These are computational validation results rather than measurements of frontier AI model performance.
+
+[Additional security conformance benchmarks](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/tls-dns-identity)
 
 ## Research direction: security and risk in agent networks
 
