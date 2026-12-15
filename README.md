@@ -38,7 +38,7 @@ The public research artifacts include aggregated measurements from three measure
 
 An exact computational benchmark for constrained communication, global role activation and confidentiality in systems of interacting agents. It examines how communication schedules and correlated hidden histories affect the synthesis of optimal evidence disclosure policies subject to persistent authorization and privacy constraints.
 
-The benchmark includes 37 synthetic ledgers, three communication schedules, an exact reference optimizer, an independently implemented replay checker, and reproducible validation artifacts. Archived local validation passed all 37 ledgers, with 24 independently certified schedule optima in the eight additional cases. These are computational validation results rather than measurements of frontier AI model performance.
+The development corpus includes 37 synthetic ledgers and three communication schedules. The public participant environment and independent practice checker are separate from the complete evaluator package. Archived local validation passed all 37 ledgers, with 24 independently certified schedule optima in the eight additional cases. These are computational validation results rather than measurements of frontier AI model performance. The earlier public development corpus is not an unseen evaluation set.
 
 **[Transactional Authorization Consistency](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/transactional-authorization-consistency)**
 
@@ -48,7 +48,7 @@ A computational benchmark for atomic authorization under partially observed tran
 
 A benchmark for exact transcript privacy and utility optimization under adaptive adversarial requests. The 47 held out inputs examine directed privacy profiles, conditional response policies, and coupled mechanism settings across multiple histories.
 
-Both benchmarks provide public participant environments, worked practice examples and independent practice verification. Reference solutions, held out inputs and exact targets remain separate to support controlled evaluations without revealing answers to participants.
+All three benchmarks provide public participant environments, worked practice examples and independent practice verification. The complete evaluator packages are maintained outside the current public participant directories. For controlled evaluations, agents receive only the participant environment; previously published material is treated as development data rather than unseen evidence.
 
 [Additional security conformance benchmarks](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/tls-dns-identity)
 
