@@ -40,6 +40,16 @@ An exact computational benchmark for constrained communication, global role acti
 
 The benchmark includes 37 synthetic ledgers, three communication schedules, an exact reference optimizer, an independently implemented replay checker, and reproducible validation artifacts. Archived local validation passed all 37 ledgers, with 24 independently certified schedule optima in the eight additional cases. These are computational validation results rather than measurements of frontier AI model performance.
 
+**[Transactional Authorization Consistency](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/transactional-authorization-consistency)**
+
+A computational benchmark for atomic authorization under partially observed transaction histories. The 32 held out ledgers span three communication schedules and test whether globally optimized policies preserve actual permissions, generation consistency, confidential permit histories and persistent authorization constraints.
+
+**[Adaptive Privacy Filters](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/adaptive-privacy-filters)**
+
+A benchmark for exact transcript privacy and utility optimization under adaptive adversarial requests. The 47 held out inputs examine directed privacy profiles, conditional response policies, and coupled mechanism settings across multiple histories.
+
+Both benchmarks provide public participant environments, worked practice examples and independent practice verification. Reference solutions, held out inputs and exact targets remain separate to support controlled evaluations without revealing answers to participants.
+
 [Additional security conformance benchmarks](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/tls-dns-identity)
 
 ## Research direction: security and risk in agent networks
