@@ -4,13 +4,13 @@
 
 University of Cincinnati
 
-I am a security and privacy researcher studying how autonomous and distributed systems interact, how adversarial behavior compromises their security guarantees, and how those guarantees can be formally established and empirically validated.
+I am a security and privacy researcher examining how autonomous and distributed systems interact, how adversarial behavior compromises their security guarantees, and how those guarantees can be formally established and empirically validated.
 
 ## Research question
 
 > How can we establish and empirically validate security and privacy guarantees in networks of autonomous, interacting AI agents operating under partial information and delegated authority?
 
-My research combines network science, mathematical modeling, source code analysis, empirical measurements and controlled computational experiments. My work on anonymity networks examines how local relay selection rules give rise to global network structure and how that structure constrains anonymity. I am extending this approach to studying how communication, coordination and delegated decisions shape the security and privacy guarantees of interacting AI agents.
+My research combines network science, mathematical modeling, source code analysis, empirical measurements and controlled computational experiments. My work on anonymity networks examines how local relay selection rules give rise to global network structure and how that structure constrains anonymity. I am extending this approach to understand how communication, coordination and delegated decisions shape the security and privacy guarantees of interacting AI agents.
 
 ## Research interests
 
