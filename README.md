@@ -1,19 +1,24 @@
 # Sunkanmi Oluwadare
 
-**Security Research | Complex Systems | AI Safety**
+**Security & Privacy Research | Autonomous and Distributed Systems**
 
 University of Cincinnati
 
-I study how the structure and interactions of complex systems determine their security and privacy guarantees. My research combines network science, mathematical modeling, source code analysis, empirical measurements and computational experiments.
+I am a security and privacy researcher studying how autonomous and distributed systems interact, how adversarial behavior compromises their security guarantees, and how those guarantees can be formally established and empirically validated.
 
-My work on anonymity networks examines how local relay selection rules give rise to global network structure and how that structure constrains anonymity. I am extending this research perspective toward the safety of interacting AI agents, with a particular interest in the relationship between communication, collective capabilities and systemic risk.
+## Research question
+
+> How can we establish and empirically validate security and privacy guarantees in networks of autonomous, interacting AI agents operating under partial information and delegated authority?
+
+My research combines network science, mathematical modeling, source code analysis, empirical measurements and controlled computational experiments. My work on anonymity networks examines how local relay selection rules give rise to global network structure and how that structure constrains anonymity. I am extending this approach to studying how communication, coordination and delegated decisions shape the security and privacy guarantees of interacting AI agents.
 
 ## Research interests
 
-* **Science of security:** Formal and empirical characterization of security guarantees in complex and distributed systems.
-* **Multiagent AI safety:** How communication, coordination and network topology influence collective capabilities, emergent behavior and systemic risks.
-* **AI capability evaluation:** Measuring security reasoning and determining whether individual model evaluations adequately characterize the capabilities and risks of interacting agents.
-* **Privacy and anonymity:** Structural privacy guarantees, adversarial observability and the limits of anonymity in communication networks.
+* **Security guarantees in autonomous and distributed systems:** Formal characterization of system security under incomplete information, distributed state and delegated authority.
+* **Communication and coordination in AI agent networks:** How communication topology, information sharing and interdependent decisions affect collective capabilities, correlated failures and systemic risk.
+* **Privacy under adaptive interaction:** How information revealed across sequences of queries and messages influences confidentiality and privacy guarantees.
+* **Empirical security evaluation:** Designing controlled experiments and benchmark methodologies to assess whether formal security properties hold in practice.
+* **Privacy and anonymity networks:** Modeling structural privacy guarantees, adversarial observability and the limits of anonymity in communication networks.
 
 ## Selected research
 
@@ -36,32 +41,31 @@ The public research artifacts include aggregated measurements from three measure
 
 **[Distributed Disclosure under Partial Information](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/distributed-disclosure)**
 
-An exact computational benchmark for constrained communication, global role activation and confidentiality in systems of interacting agents. It examines how communication schedules and correlated hidden histories affect the synthesis of optimal evidence disclosure policies subject to persistent authorization and privacy constraints.
+A coordinator must decide what evidence may be released when laboratories and clearance reviewers hold incomplete, confidential information. The benchmark tests whether a joint communication and decision policy can preserve authorization and confidentiality across all compatible histories while minimizing the cost of handling evidence and leaving claims unsubstantiated. It compares three communication schedules to isolate how information availability affects secure coordination.
 
 The development corpus includes 37 synthetic ledgers and three communication schedules. The public participant environment and independent practice checker are separate from the complete evaluator package. Archived local validation passed all 37 ledgers, with 24 independently certified schedule optima in the eight additional cases. These are computational validation results rather than measurements of frontier AI model performance. The earlier public development corpus is not an unseen evaluation set.
 
 **[Transactional Authorization Consistency](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/transactional-authorization-consistency)**
 
-A computational benchmark for atomic authorization under partially observed transaction histories. The 32 held out ledgers span three communication schedules and test whether globally optimized policies preserve actual permissions, generation consistency, confidential permit histories and persistent authorization constraints.
+An agent must decide whether a transaction can be committed when permissions, approvals and record versions are only partially observable. The benchmark tests whether policies preserve authorization, atomic updates and confidentiality in every compatible history while minimizing service cost. Its 32 held out ledgers span three communication schedules.
 
 **[Adaptive Privacy Filters](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/adaptive-privacy-filters)**
 
-A benchmark for exact transcript privacy and utility optimization under adaptive adversarial requests. The 47 held out inputs examine directed privacy profiles, conditional response policies, and coupled mechanism settings across multiple histories.
+An interactive service must respond to useful analytical requests without disclosing protected information to an analyst who adapts requests based on previous responses. Across 47 held out synthetic inputs, the benchmark tests whether a response policy maximizes legitimate utility while meeting exact privacy budgets for the complete interaction.
 
 All three benchmarks provide public participant environments, worked practice examples and independent practice verification. The complete evaluator packages are maintained outside the current public participant directories. For controlled evaluations, agents receive only the participant environment; previously published material is treated as development data rather than unseen evidence.
 
-[Additional security conformance benchmarks](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/tls-dns-identity)
+[TLS DNS Identity Matching](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/tls-dns-identity): a public conformance benchmark for determining whether a certificate's DNS name matches the intended service, a foundational identity property in distributed systems.
 
-## Research direction: security and risk in agent networks
+## Research direction: security and privacy in agent networks
 
-A central question motivating my research is whether the safety properties of individual AI agents are sufficient to characterize the safety of a system in which those agents communicate and coordinate.
+The central research question motivates four related questions:
 
-I am interested in investigating:
+1. How do communication topology, information sharing and partial observability affect what a network of agents can know, decide and safely accomplish?
+2. Under what conditions do delegated authority and interdependent decisions preserve or violate system level security guarantees, even when individual actions appear valid?
+3. How do adaptive exchanges and correlated information disclosures influence the privacy guarantees of an interacting system?
+4. How can formal models and controlled empirical evaluations establish when guarantees at the level of individual agents extend to the network, and when they fail?
 
-1. How communication topology and information sharing change the capabilities of a population of agents relative to isolated agents.
-2. Under what conditions aggregate capabilities and correlated failures make assessments based on individual agents insufficient.
-3. How constraints on communication, authorization and oversight influence the security guarantees of an interacting system.
-
-A prospective experimental approach is to compare isolated and interacting agents under controlled computational budgets, vary communication structures, and measure collective task performance, policy compliance and the effect of oversight. The objective is to establish when interaction changes system behavior beyond what can be predicted from component evaluations.
+My prospective experimental approach is to derive security properties from explicit models of communication, information and authority, then use controlled computational experiments to evaluate those properties. Comparisons of isolated and interacting agents under controlled computational budgets would measure collective performance, policy compliance, privacy loss and the effect of oversight. The benchmark collection provides synthetic environments for investigating particular aspects of these questions; it does not yet establish guarantees for deployed AI agent networks.
 
 This direction connects my background in network science and security to emerging questions in [multiagent AI safety](https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/) and [frontier capability assessment](https://deepmind.google/frontier-safety/).
