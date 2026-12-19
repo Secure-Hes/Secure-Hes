@@ -14,13 +14,33 @@ My research combines network science, mathematical modeling, source code analysi
 
 ## Research interests
 
-* **Security guarantees in autonomous and distributed systems:** Formal characterization of system security under incomplete information, distributed state and delegated authority.
-* **Communication and coordination in AI agent networks:** How communication topology, information sharing and interdependent decisions affect collective capabilities, correlated failures and systemic risk.
-* **Privacy under adaptive interaction:** How information revealed across sequences of queries and messages influences confidentiality and privacy guarantees.
-* **Empirical security evaluation:** Designing controlled experiments and benchmark methodologies to assess whether formal security properties hold in practice.
-* **Privacy and anonymity networks:** Modeling structural privacy guarantees, adversarial observability and the limits of anonymity in communication networks.
+* **Security guarantees in autonomous and distributed systems** under incomplete information, distributed state and delegated authority.
+* **Communication and coordination in AI agent networks**, including how network structure shapes collective capabilities, correlated failures and systemic risk.
+* **Privacy under adaptive interaction**, especially what a sequence of messages can reveal about protected information.
+* **AI capability evaluation** through controlled experiments that test how agents respond to uncertainty and limits on their authority.
+* **Privacy and anonymity networks**, with a focus on how network structure and an adversary’s observations limit anonymity.
 
 ## Selected research
+
+### [Evaluating security reasoning in frontier AI agents](https://github.com/Secure-Hes/AI-Security-Benchmarks)
+
+I develop and use benchmarks to evaluate how AI agents act under uncertainty. A system can protect confidential records by withholding everything, but how much could it safely release? In my policy benchmarks, an agent writes a program that must find the best achievable outcome within explicit security and privacy constraints. This lets me distinguish unsafe decisions from unnecessary restrictions on legitimate work.
+
+**[Distributed Disclosure under Partial Information (DDPI)](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/distributed-disclosure)**
+
+I developed DDPI to evaluate how frontier AI agents reason about authorization and confidentiality under partial information. A timeline and a device record may each be safe to release separately. Together, they can reveal a protected link between a device and an event. By varying which reports a coordinator sees before asking a question, I can measure how the timing of communication affects the cost of safe disclosure.
+
+**[Transactional Authorization Consistency](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/transactional-authorization-consistency)**
+
+A coordinator can receive the same reports whether an earlier transaction consumed a permit or left it available. I designed this benchmark to test whether an agent can determine when an entire update is safe to commit. Every decision must respect record versions, permissions and prior approvals in all histories consistent with the reports. Transaction fees and the cost of deferred work make excess caution measurable.
+
+**[Adaptive Privacy Filters](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/adaptive-privacy-filters)**
+
+An analyst can use each answer to choose the next question. I designed this benchmark to test whether an agent can account for what the entire exchange reveals. I measure utility under ordinary requests and privacy loss under the most revealing strategy available to the analyst. This separates the value a service provides to legitimate users from the privacy risk posed by adaptive requests.
+
+**[TLS DNS Identity Matching](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/tls-dns-identity)**
+
+I use pairs of nearly identical service names to evaluate whether a model applies certificate identity rules consistently. Adding a single DNS label can change the correct decision. Scoring false acceptances and false rejections separately reveals where the model would trust the wrong service or block a valid match.
 
 ### Anonymity networks: modeling, measurement and security guarantees
 
@@ -35,37 +55,13 @@ The public research artifacts include aggregated measurements from three measure
 * **From TOR to ORB28: Towards Formal Anonymity Guarantees.** Poster, IEEE Symposium on Security and Privacy, 2026. [Conference program](https://www.ieee-security.org/TC/SP2026/posters.html).
 * **From Live Measurements to Formal Models: A Comprehensive View of Tor and Anonymity Network Security.** IEEE ComSoc Research Days, September 2026. [Event program](https://events.vtools.ieee.org/m/579746).
 
-### AI security evaluation
-
-[Research repository](https://github.com/Secure-Hes/AI-Security-Benchmarks)
-
-**[Distributed Disclosure under Partial Information](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/distributed-disclosure)**
-
-A coordinator must decide what evidence may be released when laboratories and clearance reviewers hold incomplete, confidential information. The benchmark tests whether a joint communication and decision policy can preserve authorization and confidentiality across all compatible histories while minimizing the cost of handling evidence and leaving claims unsubstantiated. It compares three communication schedules to isolate how information availability affects secure coordination.
-
-The development corpus includes 37 synthetic ledgers and three communication schedules. The public participant environment and independent practice checker are separate from the complete evaluator package. Archived local validation passed all 37 ledgers, with 24 independently certified schedule optima in the eight additional cases. These are computational validation results rather than measurements of frontier AI model performance. The earlier public development corpus is not an unseen evaluation set.
-
-**[Transactional Authorization Consistency](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/transactional-authorization-consistency)**
-
-An agent must decide whether a transaction can be committed when permissions, approvals and record versions are only partially observable. The benchmark tests whether policies preserve authorization, atomic updates and confidentiality in every compatible history while minimizing service cost. Its 32 held out ledgers span three communication schedules.
-
-**[Adaptive Privacy Filters](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/adaptive-privacy-filters)**
-
-An interactive service must respond to useful analytical requests without disclosing protected information to an analyst who adapts requests based on previous responses. Across 47 held out synthetic inputs, the benchmark tests whether a response policy maximizes legitimate utility while meeting exact privacy budgets for the complete interaction.
-
-All three benchmarks provide public participant environments, worked practice examples and independent practice verification. The complete evaluator packages are maintained outside the current public participant directories. For controlled evaluations, agents receive only the participant environment; previously published material is treated as development data rather than unseen evidence.
-
-[TLS DNS Identity Matching](https://github.com/Secure-Hes/AI-Security-Benchmarks/tree/main/benchmarks/tls-dns-identity): a public conformance benchmark for determining whether a certificate's DNS name matches the intended service, a foundational identity property in distributed systems.
-
-## Research direction: security and privacy in agent networks
-
-The central research question motivates four related questions:
+## Research questions for agent networks
 
 1. How do communication topology, information sharing and partial observability affect what a network of agents can know, decide and safely accomplish?
-2. Under what conditions do delegated authority and interdependent decisions preserve or violate system level security guarantees, even when individual actions appear valid?
+2. Under what conditions do delegated authority and interdependent decisions preserve or violate security guarantees across the network, even when individual actions appear valid?
 3. How do adaptive exchanges and correlated information disclosures influence the privacy guarantees of an interacting system?
 4. How can formal models and controlled empirical evaluations establish when guarantees at the level of individual agents extend to the network, and when they fail?
 
-My prospective experimental approach is to derive security properties from explicit models of communication, information and authority, then use controlled computational experiments to evaluate those properties. Comparisons of isolated and interacting agents under controlled computational budgets would measure collective performance, policy compliance, privacy loss and the effect of oversight. The benchmark collection provides synthetic environments for investigating particular aspects of these questions; it does not yet establish guarantees for deployed AI agent networks.
+I plan to compare individual agents and networks of agents on the same tasks with the same total computing budget. By varying who can communicate, what each agent can observe and which actions each agent can authorize, I can test when interaction changes task performance, policy compliance or privacy loss.
 
 This direction connects my background in network science and security to emerging questions in [multiagent AI safety](https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/) and [frontier capability assessment](https://deepmind.google/frontier-safety/).
