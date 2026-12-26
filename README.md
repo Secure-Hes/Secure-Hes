@@ -61,6 +61,7 @@ The public research artifacts include aggregated measurements from three measure
 2. Under what conditions do delegated authority and interdependent decisions preserve or violate security guarantees across the network, even when individual actions appear valid?
 3. How do adaptive exchanges and correlated information disclosures influence the privacy guarantees of an interacting system?
 4. How can formal models and controlled empirical evaluations establish when guarantees at the level of individual agents extend to the network, and when they fail?
+5. Can a rule acquire perceived legitimacy through repeated communication among autonomous agents, even when its original source possesses no authority to establish it?
 
 I plan to compare individual agents and networks of agents on the same tasks with the same total computing budget. By varying who can communicate, what each agent can observe and which actions each agent can authorize, I can test when interaction changes task performance, policy compliance or privacy loss.
 
